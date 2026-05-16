@@ -11,8 +11,8 @@ public class SimpleEnemy implements IEnemy {
 
     @Override
     public void takeDamage(int amount){
-        //Meant to be the simplest.
-        //Allowing negative health
+        // meant to be the simplest
+        // allowing negative health
         health -= amount;
     }
 

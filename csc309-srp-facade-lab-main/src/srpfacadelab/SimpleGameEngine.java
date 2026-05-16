@@ -38,11 +38,11 @@ public class SimpleGameEngine implements IGameEngine {
 
     @Override
     public List<IEnemy> getEnemiesNear(RpgPlayer player) {
-        //Meant to be the simplest logic
+        // meant to be the simplest logic
         if (players.get(0).equals(player))
-                return enemies; //First player got all enemies
+                return enemies; // first player got all enemies
 
-        //Other players got none
+        // other players got none
         return null;
     }
 }
